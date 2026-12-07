@@ -1,6 +1,8 @@
 import axios from 'axios';
 
-const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8082';
+const rawEnvBase = (import.meta.env.VITE_API_BASE_URL || '').trim().replace(/\/+$/, '');
+const isVercelHost = typeof window !== 'undefined' && window.location.hostname.endsWith('.vercel.app');
+const API_BASE_URL = rawEnvBase || (isVercelHost ? 'https://zaikafoodapp-backend.onrender.com' : 'http://localhost:8082');
 
 // In-memory + sessionStorage fallback access token
 let inMemoryAccessToken = typeof window !== 'undefined' ? sessionStorage.getItem('zaika_at') : null;
