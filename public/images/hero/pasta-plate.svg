@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" width="840" height="840">
+  <defs>
+    <radialGradient id="plateRim" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#2a2a2e"/>
+      <stop offset="75%" stop-color="#161618"/>
+      <stop offset="100%" stop-color="#09090a"/>
+    </radialGradient>
+    <radialGradient id="plateInner" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1d1d21"/>
+      <stop offset="100%" stop-color="#101012"/>
+    </radialGradient>
+    <filter id="sp" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#000" flood-opacity="0.7"/>
+    </filter>
+  </defs>
+  <g filter="url(#sp)">
+    <circle cx="210" cy="210" r="192" fill="url(#plateRim)" stroke="rgba(255,255,255,0.12)" stroke-width="2"/>
+    <circle cx="210" cy="210" r="138" fill="url(#plateInner)" stroke="rgba(242,107,15,0.18)" stroke-width="1.5"/>
+    <!-- Sauce drizzle -->
+    <path d="M124 196 Q210 140 296 206 Q240 286 138 256 Z" fill="#c94b1a" opacity="0.35"/>
+    <!-- Pasta mound -->
+    <ellipse cx="210" cy="212" rx="92" ry="72" fill="#f4c465"/>
+    <path d="M132 204 Q210 162 288 208 M128 222 Q210 264 292 218 M146 186 Q210 218 274 186 M152 242 Q210 212 268 242" stroke="#d49322" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <!-- Prawns -->
+    <path d="M156 178 C184 166, 198 194, 178 210 C166 218, 152 208, 156 178 Z" fill="#ff733d"/>
+    <path d="M242 204 C272 198, 282 228, 260 242 C246 250, 232 238, 242 204 Z" fill="#ff733d"/>
+    <!-- Cherry tomatoes & basil -->
+    <circle cx="176" cy="238" r="11" fill="#d62828"/>
+    <circle cx="232" cy="176" r="10" fill="#d62828"/>
+    <path d="M198 202 Q214 188 218 206 Q202 214 198 202 Z" fill="#2e7d32"/>
+  </g>
+</svg>

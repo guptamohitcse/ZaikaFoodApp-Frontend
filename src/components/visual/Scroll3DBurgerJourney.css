@@ -1,0 +1,572 @@
+.s3d-track {
+  position: relative;
+  height: 300vh;
+  width: 100%;
+}
+
+.s3d-sticky {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ── Chapter Dots ── */
+.s3d-dots {
+  position: absolute;
+  right: clamp(14px, 2.5vw, 32px);
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 40;
+}
+
+.s3d-dots button {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255, 255, 255, 0.4);
+  background: rgba(26, 10, 6, 0.55);
+  color: #FBF0D9;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 800;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+  transition: transform 0.2s, background 0.2s;
+}
+
+.s3d-dots button:hover {
+  background: #d62828;
+  transform: scale(1.1);
+}
+
+/* ── Page 1: GREAT TASTE. LAYER BY LAYER. ── */
+.s3d-page-1 {
+  position: absolute;
+  inset: 0;
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 90px clamp(20px, 5vw, 56px) 40px;
+  display: flex;
+  align-items: center;
+  z-index: 15;
+  pointer-events: none;
+}
+
+.s3d-p1-copy {
+  max-width: 500px;
+  pointer-events: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.s3d-eyebrow {
+  display: inline-block;
+  width: fit-content;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: #1C3B2B;
+  background: rgba(28, 59, 43, 0.1);
+  padding: 5px 14px;
+  border-radius: 999px;
+}
+
+.s3d-p1-title {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: clamp(2.4rem, 4.8vw, 3.9rem);
+  line-height: 0.98;
+  color: #1A120B;
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+.s3d-p1-sub {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.94rem;
+  line-height: 1.6;
+  color: #5c4333;
+  margin: 0;
+}
+
+.s3d-p1-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.s3d-btn-dark {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  background: #1C3B2B;
+  color: #FBF7EF;
+  border: none;
+  padding: 12px 26px;
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(28, 59, 43, 0.25);
+  transition: background 0.2s, transform 0.15s;
+}
+
+.s3d-btn-dark:hover {
+  background: #d62828;
+  transform: translateY(-2px);
+}
+
+.s3d-btn-outline {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #1A120B;
+  background: transparent;
+  border: 1.5px solid rgba(26, 18, 11, 0.25);
+  padding: 11px 22px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.s3d-p1-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(26, 18, 11, 0.1);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #3d2a1e;
+}
+
+.s3d-p1-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* ── Page 2: MEET YOUR NEW REGULAR ── */
+.s3d-page-2 {
+  position: absolute;
+  top: 86px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  padding: 0 20px;
+  z-index: 14;
+  pointer-events: none;
+}
+
+.s3d-p2-eyebrow {
+  display: inline-block;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  color: #FFD750;
+  margin-bottom: 8px;
+}
+
+.s3d-p2-title {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: clamp(2.1rem, 4.6vw, 3.6rem);
+  line-height: 0.98;
+  color: #FBF7EF;
+  margin: 0;
+}
+
+.s3d-p2-cards {
+  position: absolute;
+  inset: 0;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 120px 56px 0;
+  display: grid;
+  grid-template-columns: 1fr 1.1fr 1fr;
+  align-items: center;
+  gap: 20px;
+  z-index: 25;
+  pointer-events: none;
+}
+
+.s3d-carousel-arrow {
+  pointer-events: auto;
+  position: absolute;
+  top: 56%;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(251, 247, 239, 0.92);
+  color: #1C3B2B;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s, background 0.2s;
+}
+
+.s3d-carousel-arrow:hover {
+  background: #FFD750;
+  transform: scale(1.08);
+}
+
+.s3d-arrow-left { left: 10px; }
+.s3d-arrow-right { right: 10px; }
+
+.s3d-side-card {
+  pointer-events: auto;
+  background: #FBF7EF;
+  color: #1A120B;
+  border-radius: 20px;
+  padding: 20px;
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 20px 44px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+  transition: transform 0.25s ease;
+}
+
+.s3d-side-card:hover {
+  transform: translateY(-6px);
+}
+
+.s3d-card-tag {
+  display: inline-block;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #C85A17;
+  background: rgba(200, 90, 23, 0.12);
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+
+.s3d-side-card h3 {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 1.15rem;
+  margin: 0 0 6px;
+}
+
+.s3d-side-card p {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.8rem;
+  color: #5c4333;
+  margin: 0 0 14px;
+  line-height: 1.45;
+}
+
+.s3d-card-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 10px;
+  border-top: 1px solid rgba(26, 18, 11, 0.1);
+}
+
+.s3d-card-price {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  font-size: 1.15rem;
+  color: #d62828;
+}
+
+.s3d-card-cta {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #1C3B2B;
+}
+
+.s3d-p2-strip {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 22vh;
+  background: #C2521A;
+  border-top: 3px solid rgba(255, 255, 255, 0.25);
+  z-index: 4;
+  pointer-events: none;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 18px;
+}
+
+.s3d-strip-dots {
+  display: flex;
+  gap: 8px;
+}
+
+.s3d-strip-dots span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(251, 247, 239, 0.4);
+  transition: width 0.2s, background 0.2s;
+}
+
+.s3d-strip-dots span.active {
+  width: 22px;
+  border-radius: 999px;
+  background: #FBF7EF;
+}
+
+/* ── Page 3: GOOD TO GO ── */
+.s3d-page-3 {
+  position: absolute;
+  top: 88px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  padding: 0 20px;
+  z-index: 25;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.s3d-p3-eyebrow {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  color: #FFD750;
+}
+
+.s3d-p3-title {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  line-height: 0.96;
+  color: #FBF7EF;
+  margin: 0;
+}
+
+.s3d-p3-sub {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.9rem;
+  color: rgba(251, 247, 239, 0.9);
+  max-width: 460px;
+  margin: 0;
+}
+
+.s3d-btn-cream {
+  margin-top: 4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  background: #FBF7EF;
+  color: #1A120B;
+  border: none;
+  padding: 11px 26px;
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.22);
+  transition: transform 0.2s, background 0.2s;
+}
+
+.s3d-btn-cream:hover {
+  background: #1C3B2B;
+  color: #FBF7EF;
+  transform: translateY(-2px);
+}
+
+/* Kraft Wrapper Stage with Folding Flaps */
+.s3d-wrap-stage {
+  position: absolute;
+  bottom: 8vh;
+  width: clamp(270px, 34vw, 390px);
+  height: 180px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  z-index: 22;
+  pointer-events: none;
+}
+
+.s3d-kraft-base {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 112px;
+  background: repeating-linear-gradient(
+    -18deg,
+    #E2C49A 0px,
+    #E2C49A 28px,
+    #D6B485 28px,
+    #D6B485 56px
+  );
+  border-radius: 20px;
+  box-shadow: 0 24px 44px rgba(0, 0, 0, 0.34);
+  transform: perspective(700px) rotateX(24deg);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 10px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: rgba(74, 42, 16, 0.65);
+}
+
+.s3d-kraft-flap {
+  position: absolute;
+  bottom: 18px;
+  width: 54%;
+  height: 132px;
+  background: repeating-linear-gradient(
+    22deg,
+    #E8CCA4 0px,
+    #E8CCA4 24px,
+    #DAB88B 24px,
+    #DAB88B 48px
+  );
+  border: 1px solid rgba(120, 74, 28, 0.25);
+  box-shadow: 0 16px 30px rgba(0, 0, 0, 0.24);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: rgba(74, 42, 16, 0.55);
+}
+
+.s3d-flap-left {
+  left: 2%;
+  border-radius: 18px 10px 10px 18px;
+  transform-origin: left center;
+}
+
+.s3d-flap-right {
+  right: 2%;
+  border-radius: 10px 18px 18px 10px;
+  transform-origin: right center;
+}
+
+.s3d-kraft-seal {
+  position: absolute;
+  bottom: 62px;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: #1C3B2B;
+  border: 3px solid #FBF7EF;
+  color: #FBF7EF;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 0.8rem;
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.35);
+  z-index: 30;
+}
+
+.s3d-kraft-seal small {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.58rem;
+  color: #FFD750;
+}
+
+/* ── Center 3D Burger Anchor ── */
+.s3d-burger-anchor {
+  position: relative;
+  z-index: 18;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.s3d-burger-tilt {
+  position: relative;
+  width: clamp(230px, 28vw, 370px);
+  height: clamp(230px, 28vw, 370px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  will-change: transform;
+  transition: transform 0.16s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.s3d-whole-burger,
+.s3d-layer-bun {
+  position: absolute;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 24px 36px rgba(0, 0, 0, 0.32));
+}
+
+.s3d-layers-group {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.s3d-layer-item {
+  position: absolute;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.s3d-layer-item img {
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 16px 20px rgba(0, 0, 0, 0.3));
+}
+
+@media (max-width: 900px) {
+  .s3d-page-1 {
+    align-items: flex-start;
+    padding-top: 84px;
+    text-align: center;
+    justify-content: center;
+  }
+  .s3d-p1-copy {
+    align-items: center;
+  }
+  .s3d-p2-cards {
+    grid-template-columns: 1fr 1fr;
+    padding-top: 240px;
+  }
+  .s3d-card-spacer {
+    display: none;
+  }
+  .s3d-dots {
+    display: none;
+  }
+}

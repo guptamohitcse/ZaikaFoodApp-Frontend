@@ -1,0 +1,87 @@
+.intro-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: #1a0a06;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.intro-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+  padding: 0 24px;
+}
+
+/* Three animated dots */
+.intro-dots {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.intro-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #d62828;
+  animation: dotPulse 1.2s ease-in-out infinite;
+}
+
+.intro-dot:nth-child(2) { animation-delay: 0.15s; }
+.intro-dot:nth-child(3) { animation-delay: 0.3s; }
+
+@keyframes dotPulse {
+  0%, 80%, 100% { transform: scale(0.6); opacity: 0.4; }
+  40% { transform: scale(1.1); opacity: 1; }
+}
+
+.intro-brand-text {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: clamp(3rem, 8vw, 5rem);
+  color: #F5E3CD;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  margin: 0;
+}
+
+.intro-tagline {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: rgba(245, 227, 205, 0.5);
+  letter-spacing: 0.06em;
+  margin: 0;
+}
+
+.intro-message {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(245, 227, 205, 0.35);
+  margin: 0;
+}
+
+.intro-progress-track {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: rgba(245, 227, 205, 0.1);
+}
+
+.intro-progress-fill {
+  height: 100%;
+  background: #d62828;
+  transition: width 0.08s linear;
+}

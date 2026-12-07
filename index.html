@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#140806" />
+    <meta name="description" content="Zaika — Fresh wood-fired pizzas, smash burgers, and royal biryani delivered hot." />
+    <link id="zaika-favicon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='18' fill='%2324070E'/><path d='M33 7c2 11-7 16-7 25 0 4 2 7 5 8-2-6 3-11 6-15 6 7 11 14 11 23 0 9-7 13-16 13s-16-6-16-16c0-11 8-19 11-26 2-5 3-9 6-12z' fill='%23E02F24'/><path d='M32 25c3 5 7 10 7 16 0 6-3 10-7 10s-7-4-7-10c0-6 4-11 7-16z' fill='%23FF6B2B'/><path d='M32 37c2 3 3 6 3 9 0 3-1 5-3 5s-3-2-3-5c0-3 1-6 3-9z' fill='%23FFD750'/></svg>" />
+    <script>
+      (function () {
+        var link = document.getElementById('zaika-favicon');
+        if (!link || typeof document.createElement !== 'function') return;
+        if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        var canvas = document.createElement('canvas');
+        canvas.width = 64;
+        canvas.height = 64;
+        var ctx = canvas.getContext('2d');
+        if (!ctx) return;
+
+        var t = 0;
+        function drawFlame() {
+          if (document.hidden) return;
+          t += 0.35;
+          var sway = Math.sin(t) * 3.2;
+          var flicker = Math.cos(t * 1.7) * 2.5;
+          var tipY = 7 + flicker;
+
+          ctx.clearRect(0, 0, 64, 64);
+
+          // Dark Zaika badge background
+          ctx.fillStyle = '#24070E';
+          ctx.beginPath();
+          ctx.roundRect(2, 2, 60, 60, 16);
+          ctx.fill();
+
+          // Subtle warm glow behind flame
+          var glow = ctx.createRadialGradient(32, 38, 4, 32, 36, 26);
+          glow.addColorStop(0, 'rgba(255, 59, 31, 0.45)');
+          glow.addColorStop(1, 'rgba(224, 47, 36, 0)');
+          ctx.fillStyle = glow;
+          ctx.fillRect(0, 0, 64, 64);
+
+          // Outer moving red flame
+          var outerGrad = ctx.createLinearGradient(32, tipY, 32, 57);
+          outerGrad.addColorStop(0, '#FF3B1F');
+          outerGrad.addColorStop(0.55, '#E02F24');
+          outerGrad.addColorStop(1, '#9E1111');
+          ctx.fillStyle = outerGrad;
+          ctx.beginPath();
+          ctx.moveTo(32 + sway, tipY);
+          ctx.bezierCurveTo(44 + sway * 0.6, 18, 52, 30, 50, 42);
+          ctx.bezierCurveTo(49, 52, 41, 57, 32, 57);
+          ctx.bezierCurveTo(23, 57, 15, 52, 14, 42);
+          ctx.bezierCurveTo(12, 30, 22 + sway * 0.4, 20, 32 + sway, tipY);
+          ctx.closePath();
+          ctx.fill();
+
+          // Middle red-orange tongue
+          var midGrad = ctx.createLinearGradient(32, 22, 32, 55);
+          midGrad.addColorStop(0, '#FF6B2B');
+          midGrad.addColorStop(1, '#E02F24');
+          ctx.fillStyle = midGrad;
+          ctx.beginPath();
+          ctx.moveTo(32 - sway * 0.7, 22 - flicker * 0.6);
+          ctx.bezierCurveTo(40, 30, 43, 38, 41, 46);
+          ctx.bezierCurveTo(39, 52, 36, 54, 32, 54);
+          ctx.bezierCurveTo(28, 54, 25, 52, 23, 46);
+          ctx.bezierCurveTo(21, 38, 25, 30, 32 - sway * 0.7, 22 - flicker * 0.6);
+          ctx.closePath();
+          ctx.fill();
+
+          // Inner bright gold core
+          ctx.fillStyle = '#FFD750';
+          ctx.beginPath();
+          ctx.moveTo(32 + sway * 0.4, 34 + flicker * 0.4);
+          ctx.bezierCurveTo(36, 40, 37, 46, 35, 50);
+          ctx.bezierCurveTo(34, 52, 30, 52, 29, 50);
+          ctx.bezierCurveTo(27, 46, 28, 40, 32 + sway * 0.4, 34 + flicker * 0.4);
+          ctx.closePath();
+          ctx.fill();
+
+          // Rising red-gold ember spark
+          var sparkY = 18 - ((t * 4) % 12);
+          var sparkX = 44 + Math.sin(t * 2) * 3;
+          ctx.fillStyle = '#FF5A36';
+          ctx.beginPath();
+          ctx.arc(sparkX, sparkY, 2.2, 0, Math.PI * 2);
+          ctx.fill();
+
+          link.type = 'image/png';
+          link.href = canvas.toDataURL('image/png');
+        }
+
+        drawFlame();
+        setInterval(drawFlame, 120);
+      })();
+    </script>
+    <title>Zaika | Taste that stays with you</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#F5E3CD] dark:bg-[#140806] text-[#1a0a06] dark:text-[#F5E3CD] selection:bg-[#ffb703] selection:text-[#140806] antialiased overflow-x-hidden min-h-screen">
+    <div id="root"></div>
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

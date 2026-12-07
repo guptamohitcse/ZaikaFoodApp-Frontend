@@ -1,0 +1,292 @@
+.pd-hero {
+  position: relative;
+  width: 100%;
+  min-height: calc(100vh - 66px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 72px clamp(18px, 4vw, 48px) 32px;
+  overflow: hidden;
+  user-select: none;
+}
+
+/* ── Split Color Quadrants (Red Top / Cream Bottom-Left / Plum Bottom-Right) ── */
+.pd-bg-grid {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 58% 42%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.pd-bg-top {
+  grid-column: 1 / -1;
+  grid-row: 1;
+  background: #E02F24;
+}
+
+.pd-bg-bot-left {
+  grid-column: 1;
+  grid-row: 2;
+  background: #FBF0D9;
+}
+
+.pd-bg-bot-right {
+  grid-column: 2;
+  grid-row: 2;
+  background: #3B0D1E;
+}
+
+/* ── Sparkles ── */
+.pd-sparkle {
+  position: absolute;
+  font-size: clamp(1.2rem, 2.2vw, 2rem);
+  color: #FBF0D9;
+  opacity: 0.9;
+  z-index: 1;
+  pointer-events: none;
+  animation: pdTwinkle 2.8s ease-in-out infinite;
+}
+
+.pd-sp-1 { top: 14%; left: 7%; animation-delay: 0s; }
+.pd-sp-2 { top: 18%; right: 8%; color: #FFD750; animation-delay: 0.6s; }
+.pd-sp-3 { bottom: 18%; left: 38%; color: #E02F24; animation-delay: 1.2s; }
+.pd-sp-4 { bottom: 14%; right: 6%; color: #FFD750; animation-delay: 0.4s; }
+
+@keyframes pdTwinkle {
+  0%, 100% { transform: scale(1) rotate(0deg); opacity: 0.85; }
+  50%      { transform: scale(1.25) rotate(12deg); opacity: 1; }
+}
+
+/* ── Curved SVG Headline ── */
+.pd-arc-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 820px;
+  margin-top: 18px;
+  margin-bottom: -100px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.pd-arc-svg {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.pd-arc-text {
+  font-family: 'Syne', 'Outfit', sans-serif;
+  font-weight: 800;
+  font-size: 56px;
+  fill: #FBF0D9;
+  letter-spacing: 0.03em;
+}
+
+/* ── Center Burger Stage ── */
+.pd-center-stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: -16px 0 18px;
+  transform: translateY(-18px);
+  z-index: 5;
+}
+
+.pd-hero-burger {
+  width: clamp(240px, 28vw, 370px);
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 24px 36px rgba(0, 0, 0, 0.35));
+}
+
+.pd-float-ing {
+  position: absolute;
+  width: clamp(50px, 6.2vw, 82px);
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 16px rgba(0, 0, 0, 0.25));
+  pointer-events: none;
+  z-index: 3;
+  animation: pdIngBob 3.8s ease-in-out infinite;
+}
+
+.pd-fi-1 { top: 4%; left: -26%; --r: -12deg; animation-delay: 0s; }
+.pd-fi-2 { top: 10%; right: -26%; --r: 14deg; animation-delay: 0.5s; }
+.pd-fi-3 { bottom: 16%; left: -30%; --r: 8deg; animation-delay: 1s; }
+.pd-fi-4 { bottom: 12%; right: -28%; --r: -10deg; animation-delay: 0.3s; }
+
+@keyframes pdIngBob {
+  0%, 100% { transform: translateY(0) rotate(var(--r, 0deg)); }
+  50%      { transform: translateY(-12px) rotate(calc(var(--r, 0deg) + 6deg)); }
+}
+
+/* ── Bottom Split Content ── */
+.pd-bottom-row {
+  position: relative;
+  width: 100%;
+  max-width: 1180px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: end;
+  gap: 32px;
+  z-index: 6;
+  margin-top: 8px;
+}
+
+.pd-party-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 440px;
+}
+
+.pd-num-pill {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #2B0D16;
+  color: #FBF0D9;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pd-party-title {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: clamp(1.85rem, 3.4vw, 2.7rem);
+  line-height: 0.96;
+  color: #2B0D16;
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+.pd-party-sub {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: #5c3a25;
+  margin: 0;
+}
+
+.pd-party-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.pd-cta-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+  background: #E02F24;
+  color: #FFFFFF;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(224, 47, 36, 0.28);
+  transition: background 0.2s, transform 0.15s;
+}
+
+.pd-cta-primary:hover {
+  background: #3B0D1E;
+  transform: translateY(-1px);
+}
+
+.pd-cta-link {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #2B0D16;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Bottom Right Plum Stats */
+.pd-plum-stats {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 14px;
+  text-align: right;
+}
+
+.pd-plum-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #3B0D1E;
+  background: #FFD750;
+  padding: 6px 14px;
+  border-radius: 999px;
+}
+
+.pd-stats-grid {
+  display: flex;
+  gap: 26px;
+}
+
+.pd-stat-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.pd-stat-val {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 1.35rem;
+  color: #FBF0D9;
+}
+
+.pd-stat-lbl {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: rgba(251, 240, 217, 0.65);
+}
+
+@media (max-width: 768px) {
+  .pd-bg-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: 52% 28% 20%;
+  }
+  .pd-bg-bot-left { grid-column: 1; grid-row: 2; }
+  .pd-bg-bot-right { grid-column: 1; grid-row: 3; }
+
+  .pd-arc-wrap {
+    margin-bottom: -44px;
+  }
+  .pd-arc-text {
+    font-size: 46px;
+  }
+  .pd-float-ing {
+    display: none;
+  }
+  .pd-bottom-row {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .pd-plum-stats {
+    align-items: flex-start;
+    text-align: left;
+  }
+}

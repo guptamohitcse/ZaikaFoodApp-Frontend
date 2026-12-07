@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 140" width="640" height="280">
+  <defs>
+    <radialGradient id="bunT" cx="45%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#f5b963"/>
+      <stop offset="65%" stop-color="#d47d2a"/>
+      <stop offset="100%" stop-color="#8c4410"/>
+    </radialGradient>
+    <filter id="sbt" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+  <g filter="url(#sbt)">
+    <path d="M28 106 C28 36, 92 16, 160 16 C228 16, 292 36, 292 106 C292 118, 272 124, 160 124 C48 124, 28 118, 28 106 Z" fill="url(#bunT)"/>
+    <!-- Sesame seeds -->
+    <ellipse cx="105" cy="48" rx="6" ry="3" transform="rotate(-18 105 48)" fill="#fff3d6"/>
+    <ellipse cx="145" cy="36" rx="6" ry="3" transform="rotate(12 145 36)" fill="#fff3d6"/>
+    <ellipse cx="188" cy="42" rx="6" ry="3" transform="rotate(-8 188 42)" fill="#fff3d6"/>
+    <ellipse cx="225" cy="56" rx="6" ry="3" transform="rotate(22 225 56)" fill="#fff3d6"/>
+    <ellipse cx="82" cy="68" rx="5.5" ry="2.8" transform="rotate(-25 82 68)" fill="#fff3d6"/>
+    <ellipse cx="162" cy="58" rx="6" ry="3" transform="rotate(5 162 58)" fill="#fff3d6"/>
+    <ellipse cx="128" cy="70" rx="5.5" ry="2.8" transform="rotate(-10 128 70)" fill="#fff3d6"/>
+    <ellipse cx="204" cy="72" rx="5.5" ry="2.8" transform="rotate(15 204 72)" fill="#fff3d6"/>
+  </g>
+</svg>

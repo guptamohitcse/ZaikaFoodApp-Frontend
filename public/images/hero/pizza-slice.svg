@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="480" height="480">
+  <defs>
+    <radialGradient id="crust" cx="50%" cy="20%" r="80%">
+      <stop offset="0%" stop-color="#e39a48"/>
+      <stop offset="100%" stop-color="#9e5316"/>
+    </radialGradient>
+    <linearGradient id="cheese" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe169"/>
+      <stop offset="60%" stop-color="#f7b731"/>
+      <stop offset="100%" stop-color="#e88a1a"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <!-- Pizza slice triangle -->
+    <path d="M40 48 Q120 18 200 48 L120 218 Z" fill="url(#cheese)" stroke="#c93b1a" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Crust -->
+    <path d="M34 50 Q120 14 206 50 Q212 34 198 26 Q120 -6 42 26 Q28 34 34 50 Z" fill="url(#crust)"/>
+    <!-- Pepperoni -->
+    <circle cx="96" cy="86" r="18" fill="#b7261a" stroke="#7d140c" stroke-width="2"/>
+    <circle cx="91" cy="81" r="3" fill="#e56b55" opacity="0.6"/>
+    <circle cx="102" cy="91" r="2.5" fill="#e56b55" opacity="0.6"/>
+    <circle cx="144" cy="96" r="17" fill="#b7261a" stroke="#7d140c" stroke-width="2"/>
+    <circle cx="140" cy="92" r="3" fill="#e56b55" opacity="0.6"/>
+    <circle cx="120" cy="148" r="16" fill="#b7261a" stroke="#7d140c" stroke-width="2"/>
+    <circle cx="116" cy="143" r="2.5" fill="#e56b55" opacity="0.6"/>
+    <!-- Basil leaf -->
+    <path d="M116 112 Q132 100 134 118 Q118 126 116 112 Z" fill="#2e7d32"/>
+    <path d="M116 112 L130 116" stroke="#81c784" stroke-width="1.5"/>
+  </g>
+</svg>

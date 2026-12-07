@@ -1,0 +1,57 @@
+.cheese-drip-container {
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  width: 100%;
+  pointer-events: none;
+  z-index: 15;
+  overflow: visible;
+}
+
+.cheese-drip-svg {
+  width: 100%;
+  height: 28px;
+  filter: drop-shadow(0 2px 4px rgba(255, 183, 3, 0.4));
+}
+
+.cheese-drop {
+  animation: cheeseDripLoop 2.4s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.drop-1 {
+  animation-delay: 0s;
+}
+
+.drop-2 {
+  animation-delay: 0.8s;
+}
+
+.drop-3 {
+  animation-delay: 1.4s;
+}
+
+@keyframes cheeseDripLoop {
+  0% {
+    transform: scale(0.6) translateY(0);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(1.1) translateY(4px);
+    opacity: 1;
+  }
+  85% {
+    transform: scale(0.8) translateY(12px);
+    opacity: 0.4;
+  }
+  100% {
+    transform: scale(0.2) translateY(16px);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cheese-drop {
+    animation: none;
+  }
+}

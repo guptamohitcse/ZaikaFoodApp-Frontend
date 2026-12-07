@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="640" height="520">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5efe6"/>
+      <stop offset="55%" stop-color="#e3d5c1"/>
+      <stop offset="100%" stop-color="#bfa98c"/>
+    </linearGradient>
+    <filter id="swb" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+  <g filter="url(#swb)">
+    <!-- Kraft parchment wrap -->
+    <path d="M54 90 Q160 44 266 90 L246 218 Q160 242 74 218 Z" fill="url(#paper)" stroke="#a38b6d" stroke-width="2"/>
+    <path d="M54 90 L160 144 L266 90" fill="none" stroke="#c8b69e" stroke-width="3"/>
+    <!-- Brand wax seal / tape -->
+    <circle cx="160" cy="146" r="24" fill="#F26B0F"/>
+    <text x="160" y="152" text-anchor="middle" fill="#0A0A0A" font-family="Georgia, serif" font-weight="bold" font-size="16">S</text>
+    <!-- Peeking bun top & lettuce -->
+    <path d="M88 86 C96 52, 224 52, 232 86" fill="#d47d2a"/>
+    <path d="M92 86 Q120 74 148 88 Q180 72 228 86" fill="none" stroke="#4caf50" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>

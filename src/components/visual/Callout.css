@@ -1,0 +1,95 @@
+.callout-box {
+  position: absolute;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  pointer-events: none;
+}
+
+.callout-left {
+  top: 36%;
+  left: 2%;
+  flex-direction: row;
+}
+
+.callout-right {
+  top: 48%;
+  right: 2%;
+  flex-direction: row-reverse;
+}
+
+.callout-text {
+  background: rgba(18, 3, 6, 0.75);
+  backdrop-filter: blur(8px);
+  padding: 6px 14px;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 107, 53, 0.35);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.callout-title {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.02em;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.callout-subtitle {
+  font-size: 0.7rem;
+  color: #ffb703;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.callout-pointer {
+  display: flex;
+  align-items: center;
+}
+
+.pointer-right {
+  flex-direction: row;
+}
+
+.pointer-left {
+  flex-direction: row-reverse;
+}
+
+.callout-line {
+  display: block;
+  width: 45px;
+  height: 1.5px;
+  background: linear-gradient(90deg, rgba(255, 107, 53, 0.3), #ffb703);
+}
+
+.callout-dot {
+  position: relative;
+  width: 10px;
+  height: 10px;
+  background-color: #ffb703;
+  border-radius: 50%;
+  box-shadow: 0 0 10px #ffb703;
+}
+
+.callout-pulse {
+  position: absolute;
+  inset: -3px;
+  border-radius: 50%;
+  background: rgba(255, 183, 3, 0.4);
+  animation: pingDot 1.8s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+@keyframes pingDot {
+  75%, 100% {
+    transform: scale(2.2);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 1024px) {
+  .callout-box {
+    display: none;
+  }
+}

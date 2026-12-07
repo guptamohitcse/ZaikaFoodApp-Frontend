@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 90" width="640" height="180">
+  <defs>
+    <linearGradient id="bunB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2c478"/>
+      <stop offset="40%" stop-color="#d47d2a"/>
+      <stop offset="100%" stop-color="#7c3a0d"/>
+    </linearGradient>
+    <filter id="sbb" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+  <g filter="url(#sbb)">
+    <path d="M32 22 C32 14, 288 14, 288 22 L282 54 C278 72, 240 76, 160 76 C80 76, 42 72, 38 54 Z" fill="url(#bunB)"/>
+    <ellipse cx="160" cy="22" rx="126" ry="12" fill="#f7d294" opacity="0.55"/>
+  </g>
+</svg>

@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-base: #140806;
+  --bg-surface: #1f0e0a;
+  --bg-surface-alt: #2a130e;
+  --accent-yellow: #ffb703;
+  --accent-orange: #ff6b35;
+  --accent-red: #d62828;
+  --text-primary: #F5E3CD;
+  --text-muted: #c9ab8f;
+  --border-subtle: rgba(255, 183, 3, 0.18);
+  --radius-card: 20px;
+  --radius-pill: 9999px;
+  --shadow-surface: 0 14px 35px rgba(0, 0, 0, 0.45);
+  --ease-zaika: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html {
+  background-color: #140806;
+  color: var(--text-primary);
+}
+
+body {
+  font-family: 'Lora', Georgia, serif;
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', Georgia, serif;
+  letter-spacing: -0.02em;
+}
+
+*:focus-visible {
+  outline: 2px solid var(--accent-yellow);
+  outline-offset: 2px;
+}
+
+.zaika-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-surface);
+}
+
+.zaika-hero-glass {
+  background: rgba(31, 14, 10, 0.82);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-surface);
+}
+
+.zaika-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: var(--accent-yellow);
+  color: #140806;
+  font-family: 'Lora', Georgia, serif;
+  font-weight: 700;
+  border-radius: var(--radius-pill);
+  transition: background-color 220ms var(--ease-zaika), transform 220ms var(--ease-zaika);
+}
+
+.zaika-pill-btn:hover:not(:disabled) {
+  background-color: #ffc833;
+  transform: translateY(-1px);
+}
+
+.zaika-pill-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.zaika-pill-btn .arrow-circle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-pill);
+  background-color: #140806;
+  color: #ffb703;
+  transition: transform 240ms var(--ease-zaika);
+}
+
+.zaika-pill-btn:hover:not(:disabled) .arrow-circle {
+  transform: rotate(45deg);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

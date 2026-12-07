@@ -1,0 +1,321 @@
+.chp-crav-root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #F5E3CD;
+  color: #1a0a06;
+}
+
+.chp-crav-main {
+  flex: 1;
+}
+
+.chp-crav-hero {
+  position: relative;
+  background: #F91914;
+  color: #F5E3CD;
+  padding: 40px 24px 86px;
+  overflow: hidden;
+}
+
+.chp-crav-hero-grid {
+  max-width: 1220px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+@media (min-width: 900px) {
+  .chp-crav-hero-grid {
+    grid-template-columns: 7fr 5fr;
+  }
+}
+
+.chp-crav-hero-inner {
+  position: relative;
+  z-index: 2;
+}
+
+.chp-crav-hero-visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 330px;
+}
+
+.chp-hero-burger {
+  width: clamp(270px, 34vw, 410px);
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 22px 34px rgba(0, 0, 0, 0.38));
+  position: relative;
+  z-index: 3;
+  will-change: transform;
+}
+
+.chp-hero-float {
+  position: absolute;
+  width: clamp(70px, 8.5vw, 108px);
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 12px 18px rgba(0, 0, 0, 0.28));
+  pointer-events: none;
+  z-index: 2;
+}
+
+.chp-hf-1 { top: -2%; left: 2%; }
+.chp-hf-2 { top: 2%; right: 0%; }
+.chp-hf-3 { bottom: 6%; left: 0%; }
+.chp-hf-4 { bottom: 4%; right: 2%; }
+
+.chp-corner-sticker {
+  position: absolute;
+  top: 12%;
+  right: 8%;
+  font-family: 'Outfit', 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 0.03em;
+  color: #1a0a06;
+  background: #FFD750;
+  border: 3px solid #FFFFFF;
+  border-radius: 999px;
+  padding: 4px 14px;
+  transform: rotate(12deg);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.24);
+  z-index: 5;
+  pointer-events: none;
+}
+
+.chp-burger-press-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.chp-cheese-ooze {
+  position: absolute;
+  top: 46%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 82%;
+  height: auto;
+  pointer-events: none;
+  z-index: 4;
+  filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.28));
+}
+
+.chp-press-hint {
+  position: absolute;
+  bottom: -14px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  background: #FFD750;
+  color: #1a0a06;
+  padding: 3px 14px;
+  border-radius: 999px;
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  z-index: 5;
+}
+
+.chp-crav-pill {
+  display: inline-block;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  background: #FFD750;
+  color: #1a0a06;
+  padding: 5px 14px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+
+.chp-crav-title {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(2.4rem, 5.5vw, 4.1rem);
+  font-weight: 800;
+  line-height: 1.05;
+  color: #F5E3CD;
+  margin: 0 0 14px;
+  letter-spacing: -0.02em;
+}
+
+.chp-crav-title span {
+  color: #FFD750;
+}
+
+.chp-crav-sub {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 400;
+  font-size: clamp(0.9rem, 1.8vw, 1.05rem);
+  color: rgba(245, 227, 205, 0.92);
+  max-width: 560px;
+  margin: 0 0 24px;
+  line-height: 1.55;
+}
+
+.chp-crav-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.chp-crav-stat {
+  background: rgba(26, 10, 6, 0.22);
+  border: 1.5px solid rgba(255, 255, 255, 0.28);
+  border-radius: 16px;
+  padding: 10px 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.chp-crav-stat-val {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: #FFD750;
+  line-height: 1.1;
+}
+
+.chp-crav-stat-lbl {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 600;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  color: #F5E3CD;
+  text-transform: uppercase;
+}
+
+.chp-crav-wave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 58px;
+}
+
+.chp-crav-menu {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 28px 20px 64px;
+}
+
+.chp-crav-menu-head {
+  margin-bottom: 10px;
+}
+
+.chp-crav-menu-tag {
+  display: inline-block;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #F91914;
+}
+
+.chp-crav-menu-title {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(1.75rem, 3.6vw, 2.5rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: #1a0a06;
+  margin: 4px 0 0;
+}
+
+/* Dark mode overrides (light mode remains untouched) */
+html.dark .chp-crav-root {
+  background: #140806;
+  color: #F5E3CD;
+}
+
+html.dark .chp-crav-wave path {
+  fill: #140806;
+}
+
+html.dark .chp-crav-menu-title {
+  color: #F5E3CD;
+}
+
+/* ── Moving Promotional Ads Strip ── */
+.chp-ads-marquee {
+  width: 100%;
+  overflow: hidden;
+  padding: 8px 0 12px;
+}
+
+.chp-ads-track {
+  display: flex;
+  width: max-content;
+  animation: chpAdMarquee 36s linear infinite;
+}
+
+.chp-ads-marquee:hover .chp-ads-track {
+  animation-play-state: paused;
+}
+
+.chp-ads-group {
+  display: flex;
+  gap: 16px;
+  padding-right: 16px;
+}
+
+.chp-ad-card {
+  width: 310px;
+  height: 104px;
+  border-radius: 20px;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(26, 10, 6, 0.1);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease;
+  flex-shrink: 0;
+}
+
+.chp-ad-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 14px 30px rgba(26, 10, 6, 0.2);
+}
+
+@keyframes chpAdMarquee {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* Dynamic internal motion inside each ad card */
+.chp-ad-img-float {
+  animation: chpAdImgMotion 3.2s ease-in-out infinite;
+  transition: transform 0.35s ease;
+}
+
+.chp-ad-card:hover .chp-ad-img-float {
+  transform: scale(1.1);
+}
+
+@keyframes chpAdImgMotion {
+  0%, 100% { transform: scale(1) translateY(0); }
+  50%      { transform: scale(1.06) translateY(-3px); }
+}
+
+.chp-ad-text-swap {
+  animation: chpAdTextFade 0.4s ease-out;
+}
+
+@keyframes chpAdTextFade {
+  from { opacity: 0; transform: translateY(4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

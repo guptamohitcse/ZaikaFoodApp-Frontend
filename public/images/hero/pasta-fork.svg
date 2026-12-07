@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 340" width="560" height="680">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8e949c"/>
+      <stop offset="50%" stop-color="#eef1f5"/>
+      <stop offset="100%" stop-color="#6b7179"/>
+    </linearGradient>
+    <linearGradient id="prawn" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff8c5a"/>
+      <stop offset="100%" stop-color="#d94e1f"/>
+    </linearGradient>
+    <filter id="sf" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+  <g filter="url(#sf)">
+    <!-- Fork handle & tines -->
+    <rect x="133" y="16" width="14" height="145" rx="7" fill="url(#metal)"/>
+    <path d="M116 156 L116 218 M132 156 L132 222 M148 156 L148 222 M164 156 L164 218" stroke="url(#metal)" stroke-width="6" stroke-linecap="round"/>
+    <!-- Twirled spaghetti nest -->
+    <ellipse cx="140" cy="238" rx="68" ry="44" fill="#f5c96b"/>
+    <path d="M84 232 Q140 202 196 232 M78 244 Q140 268 202 244 M92 220 Q140 245 188 220 M96 256 Q140 232 184 256" stroke="#d99b26" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <!-- Grilled Prawn -->
+    <path d="M168 214 C194 206, 206 236, 186 254 C174 264, 158 254, 164 240 C168 232, 178 230, 168 214 Z" fill="url(#prawn)"/>
+    <!-- Herb garnish -->
+    <circle cx="122" cy="226" r="5" fill="#2e7d32"/>
+    <circle cx="152" cy="252" r="4" fill="#2e7d32"/>
+  </g>
+</svg>

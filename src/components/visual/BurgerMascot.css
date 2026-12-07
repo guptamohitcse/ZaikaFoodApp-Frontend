@@ -1,0 +1,212 @@
+.bm-section {
+  position: relative;
+  width: 100%;
+  min-height: 640px;
+  background: #d62828;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  overflow: hidden;
+  padding-top: 90px;
+  padding-bottom: 50px;
+}
+
+/* Waves */
+.bm-wave-top {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 64px;
+  z-index: 1;
+}
+
+.bm-wave-bottom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 64px;
+  z-index: 6;
+}
+
+/* Header */
+.bm-header {
+  position: relative;
+  z-index: 3;
+  text-align: center;
+  margin-bottom: 18px;
+  padding: 0 16px;
+}
+
+.bm-eyebrow {
+  display: inline-block;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  background: #F5E3CD;
+  color: #d62828;
+  padding: 6px 18px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.bm-heading {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: clamp(2.4rem, 6vw, 4.5rem);
+  color: #F5E3CD;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+  margin: 0;
+}
+
+/* Info Strips */
+.bm-info-left,
+.bm-info-right {
+  position: absolute;
+  bottom: 86px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(0.78rem, 1.2vw, 0.95rem);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: rgba(245, 227, 205, 0.75);
+  pointer-events: none;
+  z-index: 4;
+}
+.bm-info-left  { left: clamp(18px, 4vw, 52px); }
+.bm-info-right { right: clamp(18px, 4vw, 52px); text-align: right; }
+
+/* Stage */
+.bm-stage {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  width: 100%;
+  max-width: 780px;
+  margin: 0 auto;
+  z-index: 2;
+}
+
+/* Eyes */
+.bm-eyes-row {
+  position: absolute;
+  top: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: clamp(28px, 6vw, 56px);
+  z-index: 10;
+}
+
+.bm-eye {
+  width: clamp(48px, 6.5vw, 72px);
+  height: clamp(48px, 6.5vw, 72px);
+  background: #FFFFFF;
+  border-radius: 50%;
+  border: 4px solid #b8201c;
+  position: relative;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.bm-pupil {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 38%;
+  height: 38%;
+  background: #1a0a06;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  will-change: transform;
+  transition: transform 0.08s ease-out;
+}
+.bm-pupil::after {
+  content: '';
+  position: absolute;
+  top: 18%;
+  left: 18%;
+  width: 32%;
+  height: 32%;
+  background: #FFFFFF;
+  border-radius: 50%;
+}
+
+/* Burger */
+.bm-burger-wrap {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  justify-content: center;
+}
+
+.bm-burger-img {
+  width: clamp(260px, 44vw, 450px);
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 20px 35px rgba(0, 0, 0, 0.3));
+  animation: burgerBob 3.5s ease-in-out infinite;
+}
+
+@keyframes burgerBob {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-12px); }
+}
+
+/* Hands */
+.bm-hand {
+  position: absolute;
+  bottom: 70px;
+  width: clamp(75px, 11vw, 130px);
+  z-index: 4;
+  animation: handWiggle 2.5s ease-in-out infinite;
+}
+.bm-hand-left  { left:  clamp(8px, 4vw, 70px); --sx: -1; animation-delay: 0.3s; }
+.bm-hand-right { right: clamp(8px, 4vw, 70px); --sx:  1; }
+
+@keyframes handWiggle {
+  0%, 100% { transform: rotate(-5deg) scaleX(var(--sx, 1)); }
+  50%      { transform: rotate(8deg)  scaleX(var(--sx, 1)); }
+}
+
+/* Sticker */
+.bm-sticker {
+  position: absolute;
+  bottom: 100px;
+  right: clamp(70px, 14vw, 190px);
+  background: #FFD750;
+  border: 3px solid #FFFFFF;
+  border-radius: 50%;
+  width: clamp(80px, 9vw, 108px);
+  height: clamp(80px, 9vw, 108px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: clamp(0.75rem, 1.2vw, 0.95rem);
+  color: #1a0a06;
+  line-height: 1.1;
+  transform: rotate(-15deg);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  z-index: 5;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .bm-section { min-height: 480px; }
+  .bm-hand, .bm-sticker { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bm-burger-img, .bm-hand { animation: none !important; }
+  .bm-pupil { transition: none; }
+}

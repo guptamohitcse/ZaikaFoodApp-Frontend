@@ -1,0 +1,191 @@
+.cf-footer {
+  background: #F5E3CD;
+  color: #1a0a06;
+  padding: 48px 24px 0;
+  border-top: 1px solid rgba(26, 10, 6, 0.08);
+  overflow: hidden;
+}
+
+.cf-inner {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.cf-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.cf-brand-block {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.cf-brand-name {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 1.6rem;
+  color: #d62828;
+  letter-spacing: -0.01em;
+}
+
+.cf-brand-tagline {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.85rem;
+  color: #8b6a5a;
+  margin: 0;
+}
+
+.cf-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: center;
+}
+
+.cf-nav-link {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #1a0a06;
+  text-decoration: none;
+  transition: color 0.2s;
+  letter-spacing: 0.02em;
+}
+
+.cf-nav-link:hover {
+  color: #d62828;
+}
+
+.cf-divider {
+  height: 1px;
+  background: rgba(26, 10, 6, 0.1);
+  margin: 28px 0 20px;
+}
+
+.cf-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.cf-copyright,
+.cf-made {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.8rem;
+  color: #8b6a5a;
+  margin: 0;
+}
+
+/* ── Giant Wordmark & Jumping Ingredients Stage ── */
+.cf-stage {
+  position: relative;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 140px 12px 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  text-align: center;
+  overflow: visible;
+}
+
+.cf-giant-logo {
+  font-family: 'Syne', 'Outfit', sans-serif;
+  font-weight: 800;
+  font-size: clamp(3.6rem, 16vw, 13.5rem);
+  line-height: 0.84;
+  letter-spacing: -0.02em;
+  color: #d62828;
+  user-select: none;
+  max-width: 100%;
+  filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.08));
+}
+
+.cf-juggle-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: visible;
+  clip-path: inset(-200px 0 0 0);
+}
+
+.cf-juggle-item {
+  position: absolute;
+  bottom: -165px;
+  width: clamp(72px, 11vw, 135px);
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 16px 20px rgba(0, 0, 0, 0.25));
+  animation: cfJumpUp var(--jdur, 2.1s) infinite;
+  animation-delay: var(--jdelay, 0s);
+  will-change: transform;
+}
+
+@keyframes cfJumpUp {
+  0%   { transform: translateY(0) rotate(0deg) scale(0.95); animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); }
+  46%  { transform: translateY(-300px) rotate(var(--jrot, 25deg)) scale(1.06); animation-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19); }
+  92%  { transform: translateY(0) rotate(calc(var(--jrot, 25deg) * 2)) scale(0.95); }
+  100% { transform: translateY(0) rotate(calc(var(--jrot, 25deg) * 2)) scale(0.95); }
+}
+
+@media (max-width: 640px) {
+  .cf-stage {
+    padding-top: 110px;
+  }
+  @keyframes cfJumpUp {
+    0%   { transform: translateY(0) rotate(0deg) scale(0.95); animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1); }
+    46%  { transform: translateY(-230px) rotate(var(--jrot, 25deg)) scale(1.04); animation-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19); }
+    92%  { transform: translateY(0) rotate(calc(var(--jrot, 25deg) * 2)) scale(0.95); }
+    100% { transform: translateY(0) rotate(calc(var(--jrot, 25deg) * 2)) scale(0.95); }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cf-juggle-item {
+    animation: none !important;
+  }
+}
+
+html.dark .cf-footer {
+  background: #140806;
+  color: #F5E3CD;
+  border-top-color: rgba(255, 255, 255, 0.1);
+}
+
+html.dark .cf-nav-link {
+  color: #F5E3CD;
+}
+
+html.dark .cf-copyright,
+html.dark .cf-made,
+html.dark .cf-brand-tagline {
+  color: rgba(245, 227, 205, 0.72);
+}
+
+html.dark .cf-divider {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+/* ── Responsive ── */
+@media (max-width: 640px) {
+  .cf-top {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .cf-nav {
+    justify-content: center;
+  }
+  .cf-bottom {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
